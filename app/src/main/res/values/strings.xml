@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">MemoryTap2025</string>
+    <string name="start_amp_tap">Start &amp; Tap!</string>
+    <string name="reset">Reset</string>
+    <string name="tap_button">Tap Button</string>
+    <string name="reset_high_scores">Reset High Scores</string>
+    <string name="score_0">Score: 0</string>
+    <string name="score">Score: %1$d</string>
+    <string name="current_symbol">Symbol: %1$s</string>
+    <string name="time_left_20">Time left: 20</string>
+    <string name="time_left">Time left: %1$d seconds</string>
+    <string name="times_up">Time\'s Up!</string>
+    <string name="top_5_scores">Top 5 Scores:</string>
+    <string name="high_scores_cleared">High Scores Reset!</string>
+</resources>

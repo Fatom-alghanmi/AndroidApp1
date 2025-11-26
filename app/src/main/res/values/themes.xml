@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base theme -->
+    <style name="Base.Theme.MemoryTap" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <!-- App theme -->
+    <style name="Theme.MemoryTap" parent="Base.Theme.MemoryTap" />
+</resources>
